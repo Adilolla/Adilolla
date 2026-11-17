@@ -1,87 +1,61 @@
-  
-  <h1>👋 Hi, I'm Adi Lolla</h1>
-  <h3>Computer Science Student @ SJSU | AI/ML Developer | Web Engineer | Data & Systems Enthusiast</h3>
-</div>
+# Hi, I'm Adi Lolla
 
----
+**Former Software Engineer Intern at IBM · Computer Science & Linguistics at SJSU, Class of 2027**
 
-## 🚀 What I'm Building
+I build backend services, real-time applications, and ML systems. I enjoy working across the full engineering lifecycle, from APIs and data pipelines to testing, deployment, monitoring, and debugging.
 
-I’m currently developing **Petspace**, an AI-powered pet care platform using computer vision to track pet behavior and well-being.  
-Exploring scalable deployment with **Docker**, **FastAPI**, **AWS**, and **Vertex AI** — pushing towards production-ready model pipelines and efficient **MLOps** practices.
+At IBM, I worked on backend services, APIs, data infrastructure, and ML workflows for production support. I'm especially interested in software engineering roles involving backend systems, cloud infrastructure, and applied AI.
 
-I also love building projects that bridge **Machine Learning** and **Full-Stack Systems**, applying **data-driven insights** to real-world performance optimization.
+## Featured work
 
----
+### [ULTRON FleetOps — Humanoid Diagnostics Platform](https://github.com/Adilolla/ultron-humanoid-anomaly-dashboard)
 
-## 💡 Interests & Focus
+A robot diagnostics prototype that simulates live telemetry, detects anomalies, and presents component-level diagnostic guidance in a fleet-style operations dashboard. The current demo monitors ULTRON-01 across five subsystem scenarios: the left knee, right shoulder, battery pack, vision stack, and balance IMU.
 
-- 🤖 **AI/ML Systems:** Computer Vision, Generative AI, Reinforcement Learning  
-- ⚙️ **Scalable Web Engineering:** API Design, Cloud-Native Apps, Real-Time Data Pipelines  
-- 🧠 **Human-Centered AI:** Linguistics, NLP, and User Experience Optimization  
-- 📊 **Quantitative Systems:** Data Analytics, Fintech, and Statistical Modeling  
+- Built an event-driven pipeline with Node.js/Express, MySQL, Redis Streams, a Python inference worker, and Socket.IO for live dashboard updates.
+- Implemented a PyTorch autoencoder workflow for anomaly scoring, versioned results, and database uniqueness constraints on event/model pairs to prevent duplicate result rows.
+- Added an optional local Qwen repair advisor through Ollama that explains persisted diagnostics, with deterministic guidance available when the model is offline.
+- Containerized the services with Docker Compose and added tests for telemetry validation, inference behavior, and diagnostic requests.
 
----
+### [UnCartify — AI-Assisted Chrome Extension](https://github.com/Adilolla/UnCartify)
 
-## 🧠 Projects
+- Reduced checkout friction by **40%** across **100+ beta users** through automated cart processing using JavaScript and AI agents.
+- Integrated Supabase authentication, Chrome APIs, and Jest for secure, tested user flows.
 
-### 🛒 UnCartify Extension
-Reduced checkout friction by **40%** across 100+ beta users through automated cart processing using **JavaScript** and **AI agents**.  
-Integrated **Supabase**, **Chrome APIs**, and **Jest** for secure, performant user flows.
+### [Yfinance — Financial Analytics Platform](https://github.com/Adilolla/YfinanceProject)
 
-### 📈 Yfinance Analytics Platform
-Accelerated stock data processing by **35%** using **Flask REST**, **Redis caching**, and **React**.  
-Designed real-time visualizations and pipelines handling **1M+ records** for live insights.
+- Accelerated stock data processing by **35%** using Flask REST APIs, Redis caching, and React.
+- Built data pipelines and real-time visualizations handling **1M+ records**.
 
----
+### [CardToSite — Business Card to Website](https://github.com/Adilolla/cardtosite)
 
-## 👔 Experience
+An applied-AI tool that turns business card photos into responsive websites in **30 seconds**, using Python, Flask, and Gemini for information extraction and HTML/CSS generation.
 
-### 💼 EON — *Software Developer Intern* (San Diego, CA)
-- Built scalable e-commerce systems using **React**, **Three.js**, and **Node.js**  
-- Improved team velocity by **20%** with automated Python-based task tools (GitHub API + AWS)
+## Experience
 
-### 🚀 Homie AI — *Growth Intern* (San Francisco, CA)
-- Automated AI-driven user engagement with **Python**, **OpenAI API**, and **Google Analytics**  
-- Increased user engagement by **20%** and conversion rate by **12%** through A/B testing
+**IBM — Software Engineer Intern (previous)**
+- Built backend services, APIs, and data infrastructure supporting production software and ML workflows.
+- Benchmarked classification models for production support and developed LLM-powered pipelines that transform unstructured data into structured information.
 
----
+**EON — Software Developer Intern · San Diego, CA**
+- Built e-commerce systems using React, Three.js, and Node.js.
+- Improved team velocity by **20%** with Python automation using the GitHub API and AWS.
 
-## 🛠️ Tech Stack
+**Homie AI — Growth Intern · San Francisco, CA**
+- Automated user engagement workflows with Python, the OpenAI API, and Google Analytics.
+- Increased user engagement by **20%** and conversion rate by **12%** through A/B testing.
 
-**Languages:** Python, Java, JavaScript/TypeScript, C++, Go  
-**Backend:** Node.js, Flask, FastAPI, Express.js  
-**Frontend:** React, Tailwind CSS, Material-UI  
-**ML/AI:** PyTorch, TensorFlow, scikit-learn, YOLOv5, OpenCV  
-**Databases:** MongoDB, PostgreSQL, Redis, Supabase  
-**Cloud & DevOps:** AWS, GCP, Docker, GitHub Actions  
-**Tools:** VS Code, PyCharm, IntelliJ, Figma, Datadog  
+## Technical toolkit
 
----
+- **Languages:** Python, Java, JavaScript/TypeScript, C++, Go
+- **Backend:** Node.js, Express, FastAPI, Flask, REST APIs, Socket.IO
+- **Data:** MySQL, PostgreSQL, Redis/Redis Streams, Supabase, MongoDB
+- **ML/AI:** PyTorch, TensorFlow, scikit-learn, YOLOv5, OpenCV, local LLM integration
+- **Frontend:** React, Tailwind CSS, Material-UI
+- **Cloud & delivery:** AWS, GCP, Docker, GitHub Actions
 
-## 🌱 Currently Learning
+## Beyond code
 
-- Advanced **MLOps** with AWS and Vertex AI  
-- **Multimodal AI** combining vision and NLP  
-- **Real-time Systems** using WebSockets and Serverless architectures  
+I enjoy tennis, Formula 1, and discovering new food spots. My interest in language also shapes how I think about usable AI tools and clear technical communication.
 
----
-
-## 🏎️ Beyond Code
-
-Outside of tech, I enjoy 🎾 playing tennis, 🏎️ watching Formula 1, and 🍜 discovering new food spots.  
-I’m also passionate about the intersection of **AI and language**, combining my **Linguistics minor** with applied AI research.
-
----
-
-## 📫 Get In Touch
-
-📧 **Email:** [Venkataadityajayarama.lolla@sjsu.edu](mailto:Venkataadityajayarama.lolla@sjsu.edu)  
-💼 **LinkedIn:** [linkedin.com/in/adityajayarama](https://linkedin.com/in/adityavlolla)  
-💻 **GitHub:** [github.com/adityajayarama](https://github.com/adilolla)
-
----
-
-<div align="center">
-  <i>“Building AI systems that understand — not just compute.”</i>
-</div>
+[LinkedIn](https://www.linkedin.com/in/adityavlolla/) · [GitHub](https://github.com/Adilolla) · [Email](mailto:Venkataadityajayarama.lolla@sjsu.edu)
