@@ -6,15 +6,15 @@ I build AI applications and the backend systems behind them. Studying computer s
 
 ## Selected projects
 
-**Captura** · Java, Angular, Python, PaddleOCR
+**[Captura](https://github.com/Adilolla/captura)** · Java, Angular, Python, PaddleOCR
 
-I'm building a tool that turns a business card into an editable website. Owners can check conflicting details before publishing. I tested extraction on 30 synthetic cards across five image variants per business. The worker found the expected name, email and phone on all 30. The current implementation is private.
+I'm building a tool that turns a business card into an editable website. Owners can check conflicting details before publishing. I tested extraction on 30 synthetic cards across five image variants per business. The worker found the expected name, email and phone on all 30.
 
-**[Fleet Diagnostics](https://github.com/Adilolla/ultron-humanoid-anomaly-dashboard)** · Node.js, Redis Streams, MySQL, PyTorch
+**[Fleet Diagnostics](https://github.com/Adilolla/fleet-diagnostics)** · Node.js, Redis Streams, MySQL, PyTorch
 
 I built a dashboard for simulated robot faults. A worker scores telemetry and reclaims stalled messages. MySQL keeps one result per event and model version. An optional local Qwen model explains the diagnosis.
 
-**[MarketLens](https://github.com/Adilolla/YfinanceProject)** · Flask, React, SQLite, Pandas
+**[MarketLens](https://github.com/Adilolla/marketlens)** · Flask, React, SQLite, Pandas
 
 I built a market dashboard that calculates indicators before sampling chart points. A reproducible local benchmark imported 1,000,100 synthetic rows in a median of 2.96 seconds across three runs.
 
