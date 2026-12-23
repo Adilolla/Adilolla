@@ -1,61 +1,108 @@
-# Hi, I'm Adi Lolla
+# Hi, I'm Aditya Jayarama Lolla
 
-**Former Software Engineer Intern at IBM · Computer Science & Linguistics at SJSU, Class of 2027**
+**Former Software Engineering Intern @ IBM & EON | Computer Science & Linguistics @ SJSU | Class of 2027**
 
-I build backend services, real-time applications, and ML systems. I enjoy working across the full engineering lifecycle, from APIs and data pipelines to testing, deployment, monitoring, and debugging.
+I build software at the intersection of backend engineering, distributed systems, and applied AI. I'm interested in turning complex technical problems into reliable, scalable products that solve real-world problems.
 
-At IBM, I worked on backend services, APIs, data infrastructure, and ML workflows for production support. I'm especially interested in software engineering roles involving backend systems, cloud infrastructure, and applied AI.
+My experience spans production infrastructure, backend APIs, machine learning pipelines, payment integrations, and AI-powered applications. My background in linguistics drives my interest in large language models, natural language processing, and building reliable AI systems.
 
-## Featured work
+## Featured Work
+
+### [Captura — AI-Powered Business Onboarding](https://github.com/Adilolla/cardtosite)
+
+An applied AI platform designed to help small businesses establish a digital presence and automate customer-facing workflows.
+
+- Developed a multimodal Gemini pipeline that transforms business card images into structured business information and editable websites, achieving a **2.42-second upload-to-preview time** in local testing.
+- Built website editing, publishing, and AI-assisted estimate generation workflows with human approval.
+- Integrated Twilio for voice-based customer intake and simulated customer communications.
+- Validated core product workflows through **11 passing automated tests** and a Cloudflare deployment dry run.
+
+**Tech Stack:** Python, JavaScript, Gemini, Twilio, Cloudflare
 
 ### [ULTRON FleetOps — Humanoid Diagnostics Platform](https://github.com/Adilolla/ultron-humanoid-anomaly-dashboard)
 
-A robot diagnostics prototype that simulates live telemetry, detects anomalies, and presents component-level diagnostic guidance in a fleet-style operations dashboard. The current demo monitors ULTRON-01 across five subsystem scenarios: the left knee, right shoulder, battery pack, vision stack, and balance IMU.
+An event-driven diagnostics platform for monitoring simulated humanoid robot telemetry, detecting anomalies, and delivering real-time component-level diagnostic guidance.
 
-- Built an event-driven pipeline with Node.js/Express, MySQL, Redis Streams, a Python inference worker, and Socket.IO for live dashboard updates.
-- Implemented a PyTorch autoencoder workflow for anomaly scoring, versioned results, and database uniqueness constraints on event/model pairs to prevent duplicate result rows.
-- Added an optional local Qwen repair advisor through Ollama that explains persisted diagnostics, with deterministic guidance available when the model is offline.
-- Containerized the services with Docker Compose and added tests for telemetry validation, inference behavior, and diagnostic requests.
+- Built a distributed processing pipeline using Node.js, Express, MySQL, Redis Streams, Python, and Socket.IO.
+- Implemented PyTorch autoencoder inference, versioned anomaly results, idempotent database writes, and pending-message recovery.
+- Integrated a local Qwen model through Ollama to explain diagnostic results, with deterministic fallback behavior when the model is unavailable.
+- Containerized services with Docker Compose and implemented tests covering telemetry validation, inference, and failure recovery.
 
-### [UnCartify — AI-Assisted Chrome Extension](https://github.com/Adilolla/UnCartify)
+**Tech Stack:** Node.js, Express, Python, PyTorch, MySQL, Redis Streams, Socket.IO, Docker, Ollama
 
-- Reduced checkout friction by **40%** across **100+ beta users** through automated cart processing using JavaScript and AI agents.
-- Integrated Supabase authentication, Chrome APIs, and Jest for secure, tested user flows.
+### [MarketLens — Financial Market Analytics Platform](https://github.com/Adilolla/YfinanceProject)
 
-### [Yfinance — Financial Analytics Platform](https://github.com/Adilolla/YfinanceProject)
+A full-stack financial analytics platform for processing, analyzing, and visualizing historical market data.
 
-- Accelerated stock data processing by **35%** using Flask REST APIs, Redis caching, and React.
-- Built data pipelines and real-time visualizations handling **1M+ records**.
+- Developed Flask REST APIs, indexed database caching, and interactive React dashboards.
+- Processed **1M+ historical records** using Pandas and NumPy, reducing processing time by **35%**.
+- Implemented reproducible performance benchmarks and optimized data delivery for responsive financial visualizations.
 
-### [CardToSite — Business Card to Website](https://github.com/Adilolla/cardtosite)
+**Tech Stack:** Python, Flask, React, Pandas, NumPy, SQLite
 
-An applied-AI tool that turns business card photos into responsive websites in **30 seconds**, using Python, Flask, and Gemini for information extraction and HTML/CSS generation.
+### [UnCartify — AI-Assisted E-Commerce Extension](https://github.com/Adilolla/UnCartify)
+
+An AI-powered Chrome extension designed to simplify online shopping and improve the checkout experience.
+
+- Reduced checkout friction by **40% across 100+ beta users** through automated cart processing and AI agents.
+- Integrated Supabase authentication, Chrome APIs, and Jest testing to support reliable user workflows.
+
+**Tech Stack:** JavaScript, Chrome APIs, Supabase, Jest
 
 ## Experience
 
-**IBM — Software Engineer Intern (previous)**
-- Built backend services, APIs, and data infrastructure supporting production software and ML workflows.
-- Benchmarked classification models for production support and developed LLM-powered pipelines that transform unstructured data into structured information.
+### IBM — Software Engineering Intern
+*June 2026 – September 2026 | Poughkeepsie, NY*
 
-**EON — Software Developer Intern · San Diego, CA**
-- Built e-commerce systems using React, Three.js, and Node.js.
-- Improved team velocity by **20%** with Python automation using the GitHub API and AWS.
+- Developed backend microservices, REST APIs, and production infrastructure across distributed IBM Z systems.
+- Refactored a large-scale React/Redux application, reducing UI code by **80%**, from 80,133 to 16,185 lines.
+- Built a Python API that reduced support ticket completion time by **over 50%**.
+- Developed reproducible machine learning benchmarking workflows across **32,442 labeled support events**.
+- Achieved **97.6% classification accuracy** and **89.5% recall** on rare customer-impacting events despite a 1,700:1 class imbalance.
+- Built an LLM-powered support automation pipeline using IBM watsonx, Granite, LangChain, and Flask, incorporating structured extraction, confidence scoring, and source-based validation.
+- Collaborated on technical design, code reviews, testing, production debugging, and cloud deployments within Agile engineering teams.
 
-**Homie AI — Growth Intern · San Francisco, CA**
-- Automated user engagement workflows with Python, the OpenAI API, and Google Analytics.
-- Increased user engagement by **20%** and conversion rate by **12%** through A/B testing.
+### EON — Full-Stack Software Engineering Intern
+*June 2025 – August 2025 | San Diego, CA*
 
-## Technical toolkit
+- Integrated **Stripe Checkout** into EON's website, implementing idempotent payment processing, structured error handling, and safe retries to prevent duplicate charges.
+- Developed Java/Spring Boot REST APIs and asynchronous scheduling workflows for a payments platform load-tested with **500+ concurrent users**.
+- Optimized SQL queries and database connection pooling, reducing measured API latency by **40%**.
+- Developed Python automation using the GitHub API and AWS, improving team velocity by **20%**.
 
-- **Languages:** Python, Java, JavaScript/TypeScript, C++, Go
-- **Backend:** Node.js, Express, FastAPI, Flask, REST APIs, Socket.IO
-- **Data:** MySQL, PostgreSQL, Redis/Redis Streams, Supabase, MongoDB
-- **ML/AI:** PyTorch, TensorFlow, scikit-learn, YOLOv5, OpenCV, local LLM integration
-- **Frontend:** React, Tailwind CSS, Material-UI
-- **Cloud & delivery:** AWS, GCP, Docker, GitHub Actions
+### Homie AI — Growth Intern
+*San Francisco, CA*
 
-## Beyond code
+- Automated user engagement workflows using Python, the OpenAI API, and Google Analytics.
+- Increased user engagement by **20%** and conversion rates by **12%** through data-driven experimentation and A/B testing.
 
-I enjoy tennis, Formula 1, and discovering new food spots. My interest in language also shapes how I think about usable AI tools and clear technical communication.
+## Technical Toolkit
+
+| Category | Technologies |
+| --- | --- |
+| Languages | Python, Java, JavaScript, TypeScript, SQL, C/C++, Go |
+| Backend & Distributed Systems | Spring Boot, Node.js, Express, FastAPI, Flask, REST APIs, Redis Streams, Socket.IO |
+| AI & Machine Learning | PyTorch, TensorFlow, scikit-learn, LangChain, LangGraph, Gemini, IBM watsonx, Ollama |
+| Data Infrastructure | MySQL, PostgreSQL, Redis, MongoDB, SQLite, Supabase, Pandas, NumPy |
+| Frontend | React, Redux, Tailwind CSS, Material-UI |
+| Cloud & Developer Infrastructure | AWS, GCP, Docker, GitHub Actions, Linux, CI/CD |
+| Testing & Reliability | pytest, Jest, API testing, performance benchmarking, idempotency, failure recovery |
+
+## Areas of Interest
+
+- Applied AI and LLM engineering
+- Natural language processing and computational linguistics
+- Distributed systems and backend infrastructure
+- Multilingual AI and cross-linguistic model evaluation
+- AI reliability and evaluation
+- Developer tools and intelligent automation
+
+## Education
+
+**San José State University**  
+Computer Science & Linguistics  
+GPA: 3.9/4.0 | Expected December 2027
+
+---
 
 [LinkedIn](https://www.linkedin.com/in/adityavlolla/) · [GitHub](https://github.com/Adilolla) · [Email](mailto:Venkataadityajayarama.lolla@sjsu.edu)
